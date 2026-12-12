@@ -143,8 +143,14 @@ OUTPUT resume.aux
 INPUT /usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 INPUT /usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 INPUT /usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
-OUTPUT resume.out
+INPUT ./resume.out
+INPUT ./resume.out
+INPUT resume.out
+INPUT resume.out
 OUTPUT resume.pdf
+INPUT ./resume.out
+INPUT ./resume.out
+OUTPUT resume.out
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/google/roboto/Roboto-Bold-lf-ot1.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/google/roboto/Roboto-Bold-lf-ot1.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/google/roboto/Roboto-Regular-lf-ot1.tfm
